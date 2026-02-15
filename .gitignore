@@ -1,0 +1,18 @@
+# Build artifacts
+*.class
+*.jar
+*.aar
+build/
+.gradle/
+
+# IDE
+.idea/
+*.iml
+local.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven local
+maven-repo/
